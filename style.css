@@ -1,0 +1,47 @@
+/* style.css */
+body {
+  font-family: 'Inter', sans-serif; /* MANUAL IMPROVEMENT: Updated base font */
+  background-color: #0f172a;
+  color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.hero-container {
+  text-align: center;
+  max-width: 650px;
+  padding: 2.5rem; /* MANUAL IMPROVEMENT: Increased padding for better breathing room */
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em; /* MANUAL IMPROVEMENT: Custom letter spacing */
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #94a3b8;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 0.85rem 2rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #3b82f6;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px); /* MANUAL IMPROVEMENT: Smooth hover elevate effect */
+}
